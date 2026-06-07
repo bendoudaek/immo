@@ -1,0 +1,6 @@
+id_propriete,type,statut,adresse,emplacement,prix,taille,chambres,salles_de_bain,caracteristiques,description,dossier_photos,date_mise_en_vente,notes
+"P001","Maison","Disponible","123 Main St","Downtown",450000,"2500 sqft",4,3,"Jardin, Garage, Cuisine Moderne","Maison familiale spacieuse avec belles vues.","Houses/P001","2026-01-15","High demand area"
+"P002","Ferme","Disponible","456 Rural Rd","Countryside",1250000,"50 acres",,,"Grange, Pâturage, Étang","Ferme en activité avec sol fertile.","Farms/P002","2025-11-20","Includes equipment"
+"P003","Industriel","Disponible","789 Industrial Park","Industrial Zone",850000,"12000 sqft",,,"Entrepôt, Quai de Chargement, Espace Bureau","Emplacement idéal pour les affaires.","Industrial/P003","2026-02-01",""
+"P004","Maison","Sous Contrat","101 Oak Ave","Suburbs",320000,"1800 sqft",3,2,"Piscine, Cheminée","Maison confortable près des écoles.","Houses/P004","2025-12-10",""
+"P005","Ferme","Disponible","202 Valley Ln","Rural",750000,"25 acres",,,"Verger, Maison, Ruisseau","Belle propriété pittoresque.","Farms/P005","2026-03-05","Great for agrotourism"

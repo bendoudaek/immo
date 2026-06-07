@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez nos biens immobiliers d'exception : appartements de luxe, fermes et terrains industriels. Un accompagnement premium pour votre projet immobilier.">
+    <title>Immobilier Pro | Biens d'Exception</title>
+    <!-- Google Fonts for premium typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Phosphor Icons for elegant icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="brand">
+                <i class="ph ph-buildings brand-icon"></i>
+                Immobilier<span class="brand-accent">Pro</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link active">Accueil</a></li>
+                <li><a href="#properties" class="nav-link">Nos Biens</a></li>
+                <li><a href="#search" class="nav-link">Rechercher</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <!-- Note: We will dynamically set the background image via CSS or JS later once the image is generated -->
+        <div class="hero-content">
+            <h1 class="hero-title fade-up">L'Excellence <br>Immobilière</h1>
+            <p class="hero-subtitle fade-up delay-1">Appartements prestigieux, domaines agricoles et terrains industriels stratégiques.</p>
+            <div class="hero-actions fade-up delay-2">
+                <a href="#properties" class="btn btn-primary">Découvrir nos biens</a>
+                <a href="#contact" class="btn btn-outline">Nous contacter</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#properties"><i class="ph ph-caret-down"></i></a>
+        </div>
+    </section>
+
+    <!-- Properties Section -->
+    <section id="properties" class="properties section">
+        <div class="container">
+            <div class="section-header fade-up">
+                <span class="section-tag">Sélection Exclusive</span>
+                <h2 class="section-title">Biens en Vedette</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="properties-grid" id="dynamic-properties">
+                <!-- Les propriétés seront chargées dynamiquement ici -->
+                <div style="text-align:center; width:100%; grid-column: 1 / -1; padding: 2rem;">
+                    <i class="ph ph-spinner ph-spin" style="font-size: 2rem; color: var(--accent);"></i>
+                    <p>Chargement des propriétés...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advanced Search Section -->
+    <section id="search" class="search section bg-light">
+        <div class="container">
+            <div class="search-wrapper glass-panel fade-up">
+                <div class="search-header">
+                    <h2>Trouvez le bien idéal</h2>
+                    <p>Utilisez notre moteur de recherche multicritères pour affiner votre sélection.</p>
+                </div>
+                <form id="searchForm" class="search-form">
+                    <div class="form-group">
+                        <label for="type"><i class="ph ph-house-line"></i> Type de bien</label>
+                        <select id="type" name="type" class="form-control">
+                            <option value="">Tous les types</option>
+                            <option value="appartement">Appartement / Villa</option>
+                            <option value="ferme">Domaine Agricole</option>
+                            <option value="industriel">Terrain Industriel</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="location"><i class="ph ph-map-trifold"></i> Localisation</label>
+                        <input type="text" id="location" name="location" class="form-control" placeholder="Ville, Code Postal...">
+                    </div>
+                    <div class="form-group">
+                        <label for="budget"><i class="ph ph-currency-eur"></i> Budget Max</label>
+                        <input type="number" id="budget" name="budget" class="form-control" placeholder="Ex: 500 000" step="10000">
+                    </div>
+                    <button type="submit" class="btn btn-primary search-btn">
+                        <i class="ph ph-magnifying-glass"></i> Rechercher
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info fade-up">
+                    <h2>Échangeons sur votre projet</h2>
+                    <p>Nos experts sont à votre disposition pour vous accompagner dans toutes les étapes de votre acquisition ou vente immobilière.</p>
+                    
+                    <div class="info-items">
+                        <div class="info-item">
+                            <div class="info-icon"><i class="ph ph-phone"></i></div>
+                            <div>
+                                <h4>Téléphone</h4>
+                                <p>+33 (0)1 23 45 67 89</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="ph ph-envelope-simple"></i></div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>contact@immobilierpro.fr</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="ph ph-map-pin-line"></i></div>
+                            <div>
+                                <h4>Agence</h4>
+                                <p>42 Avenue Montaigne, 75008 Paris</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container fade-up delay-1">
+                    <form id="contactForm" class="contact-form glass-panel">
+                        <h3>Laissez-nous un message</h3>
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" class="form-control" placeholder="Votre nom complet" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" class="form-control" placeholder="Votre adresse email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" class="form-control" placeholder="Votre numéro de téléphone">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" class="form-control" rows="4" placeholder="Décrivez votre projet..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Envoyer le message</button>
+                        <div id="formStatus" class="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="brand">
+                        <i class="ph ph-buildings brand-icon"></i>
+                        Immobilier<span class="brand-accent">Pro</span>
+                    </a>
+                    <p>L'excellence immobilière à votre service depuis plus de 15 ans. Spécialiste des biens d'exception et terrains professionnels.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#hero">Accueil</a></li>
+                        <li><a href="#properties">Nos Biens</a></li>
+                        <li><a href="#search">Rechercher</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-legal">
+                    <h4>Légal</h4>
+                    <ul>
+                        <li><a href="#">Mentions légales</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">CGU</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Immobilier Pro. Tous droits réservés.</p>
+                <div class="social-links">
+                    <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph ph-linkedin-logo"></i></a>
+                    <a href="#"><i class="ph ph-facebook-logo"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Supabase JS Client -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
