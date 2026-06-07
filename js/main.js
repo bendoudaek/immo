@@ -79,8 +79,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // === Supabase Configuration ===
     // REMPLACEZ CES VALEURS PAR CELLES DE VOTRE PROJET SUPABASE
-    const SUPABASE_URL = 'VOTRE_URL_SUPABASE';
-    const SUPABASE_ANON_KEY = 'VOTRE_CLE_ANON';
+    const SUPABASE_URL = 'https://gwyqbimrqpfxlnxslhsn.supabase.co';
+    const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imd3eXFiaW1ycXBmeGxueHNsaHNuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODA3ODIxMjYsImV4cCI6MjA5NjM1ODEyNn0.0clv6duxA4owPEvvaz86HggUWlfQj_DHIXO3GSLiuUw';
     
     let supabaseClient = null;
     if (window.supabase && SUPABASE_URL.startsWith('http')) {
